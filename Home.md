@@ -47,3 +47,5 @@ Logiquement le script doit se lancer tout seul. Sinon il suffit de lancer "go_re
 
 Suivre les consignes d'utilisation et bon jeu !
 ![Jeu](https://photos.erasme.org/images/2019/10/03/2.md.png) 
+
+Pour créer de nouvelles chambres (nouveaux environnements avec autres photos issues d'instagram), suivre le READ.ME
