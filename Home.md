@@ -1,3 +1,7 @@
+This wiki is not up-to-date and is about the old version using nodejs and instagram scraping. We keep it here as a backup... just in cas.
+
+
+
 Bienvenue sur le wiki de recto verso ! 
 
 En utilisant les photos d'Instagram publiées avec le mot-clé d'une localité (exemple #JeanMacé), Recto Verso mets en lien différentes prises de vue du quartier par entrées thématiques (marché, transport, végétation, etc).
