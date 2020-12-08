@@ -1,4 +1,4 @@
-This wiki is not up-to-date and is about the old version using nodejs and instagram scraping. We keep it here as a backup... just in cas.
+This wiki is not up-to-date and is about the old version using nodejs and instagram scraping. We keep it here as a backup... just in case.
 
 
 
